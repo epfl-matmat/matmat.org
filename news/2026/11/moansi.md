@@ -18,4 +18,4 @@ Two members of our group will give talks.
 
 **Noé's talk:** [[slides]](https://noeblassel.github.io/outreach/juliacon2026.html](https://noeblassel.github.io/outreach/moansi2026.html)
 
-[![Conference logo](/assets/2026.11.16_gamm.png)](https://moansi2026.pages.math.cnrs.fr/)
+[![Conference logo](/assets/gamm.png)](https://moansi2026.pages.math.cnrs.fr/)
