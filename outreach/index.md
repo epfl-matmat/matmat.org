@@ -41,4 +41,4 @@ Scroll to the bottom to access a recorded **virtual tour** of the exhibition.
 ## Activities at or for schools
 
 Our group regularly participates in the [EPFL high-school days (Journées d’information des gymnasiens)](https://www.epfl.ch/education/bachelor/fr/journees-d-information/) to explain about studying materials science or mathematics at EPFL to high school students. Moreover Michael has been invited to schools to give broadly accessible talks about science and research, for example:
-- [Neue Mathematik für neue Materialien](https://www.epfl.ch/education/bachelor/fr/journees-d-information/): Talk at Gauß Gymnasium in Worms, Rheinland-Pfalz (Germany).
+- [Neue Mathematik für neue Materialien](https://michael-herbst.com/talks/2026.08.11_Gauss_Gymnasium_Worms.pdf): Talk at Gauß Gymnasium in Worms, Rheinland-Pfalz (Germany).
