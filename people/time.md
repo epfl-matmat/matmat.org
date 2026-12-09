@@ -4,6 +4,9 @@
 
 Some older group pictures ...
 
+## December 2026
+![Group December 2026](/assets/2026.12.01_group.jpg)
+
 ## August 2026
 ![Group August 2026](/assets/2026.08.04_group.jpg)
 
