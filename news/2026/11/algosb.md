@@ -1,6 +1,6 @@
 +++
 title       = "Teaching at AlgoSB 2026"
-rss         = "Noé from MatMat gives a hands-on session at the AlgoSB Winter school."
+rss         = "Noé leads a hands-on at AlgoSB 2026."
 rss_pubdate = Date(2026, 11, 22)
 showdate    = Date(2026, 11, 22)
 type        = "conference"
