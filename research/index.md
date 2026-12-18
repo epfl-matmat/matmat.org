@@ -45,14 +45,20 @@ see our [**research demo notebooks**](https://showcases.matmat.org/):
     Algorithmic Differentiation in Plane-wave Density Functional Theory</a>
 </td>
 <td>
+<a href="https://showcases.matmat.org/2026/mgga_dfpt.html">
+    <img src="showcases/2026_mgga_dfpt.png" /></a>
+<a href="https://showcases.matmat.org/2026/mgga_dfpt.html">
+    AD and DFPT at the meta-GGA level</a>
+</td>
+</tr>
+
+<tr>
+<td>
 <a href="https://showcases.matmat.org/2025/error_estimate_properties.html">
     <img src="showcases/2025_error_estimate_properties.svg"/></a>
 <a href="https://showcases.matmat.org/2025/error_estimate_properties.html">
     Practical error estimates for DFT-computed properties</a>
 </td>
-</tr>
-
-<tr>
 <td>
 <a href="https://showcases.matmat.org/2025/kohn_sham_inversion.html">
     <img src="showcases/2025_kohn_sham_inversion.svg" /></a>
