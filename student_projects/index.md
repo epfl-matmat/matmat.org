@@ -293,3 +293,27 @@ Use Hessian from foundational model
 Use GP Hessian trained on geoopt trajectory (energy + forces), perhaps with foundational model as prior
 
 -->
+
+-----
+
+## Euclidean Fourier neural operators for electronic-structure computations
+**Keywords:** Statistical machine learning; Neural operators; Learning better materials models
+
+Density-functional theory (DFT) is one of the most widely used methods to simulate materials, but it is expensive and relies on approximations that limit its accuracy. 
+Machine learning can help with both. A particularly good match are *neural operators*, which are neural networks that learn maps between functions.
+In our group we recently developed *Euclidean Fourier neural operators* (EFNOs)[^efno] for this purpose.
+
+We offer projects that use EFNOs to learn parts of a DFT calculation. Possible directions are:
+
+- **Exchange-correlation functionals**: Fit the exchange-correlation functional, the key approximation in DFT, to more accurate reference data.
+- **Orbital-free DFT**: Learn the kinetic energy directly from the electron density. This avoids computing orbitals, the most expensive part of a DFT calculation.
+- **Density prediction**: Learn to predict the electron density of a material directly, as a fast surrogate for DFT.
+
+The exact topic is decided together with the student, depending on background and interests.
+
+**Requirements:**
+Strong programming skills, ideally Julia (or Python and a willingness to learn Julia);
+Experience in training machine learning models;
+Knowledge of DFT or quantum mechanics is a bonus.
+
+[^efno]: N. Bosch, N. F. Schmitz and M. F. Herbst. *Euclidean Fourier Neural Operators*. Representations for the Physical Sciences Workshop at NeurIPS 2026. (Preprint: <https://arxiv.org/abs/2608.28425>)
